@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T05:47:49.069808+00:00",
-  "count": 105,
+  "updatedAt": "2026-12-11T23:18:20.269448+00:00",
+  "count": 103,
   "events": [
     {
       "title": "ANZ Job Advertisements m/m",
@@ -753,22 +753,6 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "1.2%"
-    },
-    {
-      "title": "M2 Money Supply y/y",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%"
-    },
-    {
-      "title": "New Loans",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B"
     },
     {
       "title": "Consumer Inflation Expectations",
