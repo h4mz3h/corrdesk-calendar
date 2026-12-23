@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:12:54.736338+00:00",
+  "updatedAt": "2026-12-23T11:23:42.217815+00:00",
   "count": 51,
   "events": [
     {
@@ -171,14 +171,6 @@
       "previous": "1.8%"
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-23T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%"
-    },
-    {
       "title": "UBS Economic Expectations",
       "country": "CHF",
       "date": "2026-12-23T04:00:00-05:00",
@@ -297,6 +289,14 @@
       "impact": "High",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-24T02:02:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%"
     },
     {
       "title": "German Bank Holiday",
